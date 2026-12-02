@@ -43,5 +43,5 @@ Quotes, invoices and receipts with your logo on them, sent in a minute.
 | --- | --- |
 | Frontend | React, Next.js, TypeScript, Vite, Tailwind CSS, shadcn/ui, Motion |
 | Mobile and desktop | Expo, React Native, Tauri |
-| Backend and cloud | Cloudflare Workers, D1, R2, Firebase, Appwrite |
+| Backend and cloud | Node.js, Express.js, Cloudflare Workers, D1, R2, Firebase, Appwrite |
 | Tooling | Git, GitHub Actions, Vercel, Docker, Python |
