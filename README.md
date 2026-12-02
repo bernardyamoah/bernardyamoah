@@ -1,52 +1,43 @@
-<h1 align="center">Hi 👋, I'm Bernard Yamoah</h1>
-<p align="center">A passionate Frontend Engineer, optimist, and community builder dedicated to crafting intuitive and scalable web applications.</p>
+# Bernard Yamoah
 
-<a href="https://app.daily.dev/bernardyamoah"><img src="https://api.daily.dev/devcards/v2/jVxQsNXkki4RxkPFaMK8B.png?type=default&r=gr0" width="356" alt="Bernard Yamoah's Dev Card"/></a>
+Software engineer in Accra, Ghana. I design and build web, mobile and desktop products, mostly in TypeScript.
 
----
+[Portfolio](https://bernardyamoah.com) · [X](https://x.com/byayamoah) · [LinkedIn](https://linkedin.com/in/bernard-yamoah-971386132)
 
-### 💡 About Me
-- 🚀 Frontend Engineer at **Gigsama**, building scalable and impactful digital solutions. 
----
+## Now
 
-### 🌐 Connect with me:
-<p align="left">
-  <a href="https://twitter.com/byayamoah" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" height="30" width="40" />
-  </a>
-  <a href="https://linkedin.com/in/bernard-yamoah-971386132" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-  </a>
-  <a href="https://instagram.com/be_r_n_ard" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" />
-  </a>
-</p>
+- Software engineer at [BuddyVotes](https://election.buddyvotes.io/), building the election software schools and clubs use: voter lists, ballots, MoMo payments and results.
+- Building my own products: Stash, subtrack, Whisper Studio and Invoice Studio.
+- Lending a hand at [Penkra](https://penkra.com/).
 
----
+## Projects
 
-### 🛠️ Tech Stack & Tools:
-- **Frontend:** Next.js, React, TypeScript, Tailwind CSS, Framer Motion, Zustand, ShadCN UI
-- **Backend:** Firebase, Appwrite
-- **Dev Tools:** Git, GitHub, Vercel, Docker
-- **Other:** Python, MATLAB, PyTorch
+**[Stash](https://stash.bernardyamoah.com)** · [source](https://github.com/bernardyamoah/stash)
+A personal inspiration library for Android, Mac, Windows and the web. Share a link, post or screenshot from any app and it becomes a card you sort into boards and find by what you remember. Devices pair with a QR code, no account. Free and open source.
+Expo, React Native, Tauri, Cloudflare Workers, D1, R2.
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original-wordmark.svg" width="40" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-icon.svg" width="40" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="40" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" />
-</p>
+**[subtrack](https://subtrack.bernardyamoah.com)**
+An Android app that reads MoMo and bank texts on the phone, finds every subscription and reminds you before each one charges. The texts never leave the phone.
+Expo, React Native, TypeScript.
 
----
+**[Whisper Studio](https://transcribe.bernardyamoah.com/#studio)** · [source](https://github.com/bernardyamoah/local-whisper-transcription)
+Transcription that runs on your own Mac: voice notes, interviews and lectures, with editing and subtitle export. Nothing is uploaded.
+TypeScript, Whisper.
 
-### 📊 GitHub Stats
-<div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;">
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=bernardyamoah&show_icons=true&locale=en&layout=compact" alt="Top Languages" width="350" />
-  <img src="https://github-readme-stats.vercel.app/api?username=bernardyamoah&show_icons=true&locale=en" alt="GitHub Stats" width="350" />
-  <!--<img src="https://github-readme-streak-stats.herokuapp.com/?user=bernardyamoah&" alt="GitHub Streak" width="350" />-->
-</div>
+**[Invoice Studio](https://invoice.bernardyamoah.com)**
+Quotes, invoices and receipts with your logo on them, sent in a minute.
 
----
+### Work
+
+- **[Atferd](https://www.atferd.com/)** (Gigsama, 2024 to 2026): built the whole frontend, from the landing page to the admin and clinician dashboards.
+- **[FarmSense](https://farmsense.app/)** (Sesi Technologies, 2023 to 2026): led the frontend of a dashboard for teams that look after farmers: records, field maps and soil tests.
+- **[BuddyVotes](https://election.buddyvotes.io/)** (2026 to now): online elections for schools and organisations.
+
+## Skills
+
+| | |
+| --- | --- |
+| Frontend | React, Next.js, TypeScript, Vite, Tailwind CSS, shadcn/ui, Motion |
+| Mobile and desktop | Expo, React Native, Tauri |
+| Backend and cloud | Cloudflare Workers, D1, R2, Firebase, Appwrite |
+| Tooling | Git, GitHub Actions, Vercel, Docker, Python |
