@@ -6,9 +6,7 @@ Software engineer in Accra, Ghana. I design and build web, mobile and desktop pr
 
 ## Now
 
-- Software engineer at [BuddyVotes](https://election.buddyvotes.io/), building the election software schools and clubs use: voter lists, ballots, MoMo payments and results.
 - Building my own products: Stash, subtrack, Whisper Studio and Invoice Studio.
-- Lending a hand at [Penkra](https://penkra.com/).
 
 ## Projects
 
@@ -26,12 +24,6 @@ TypeScript, Whisper.
 
 **[Invoice Studio](https://invoice.bernardyamoah.com)**
 Quotes, invoices and receipts with your logo on them, sent in a minute.
-
-### Work
-
-- **[Atferd](https://www.atferd.com/)** (Gigsama, 2024 to 2026): built the whole frontend, from the landing page to the admin and clinician dashboards.
-- **[FarmSense](https://farmsense.app/)** (Sesi Technologies, 2023 to 2026): led the frontend of a dashboard for teams that look after farmers: records, field maps and soil tests.
-- **[BuddyVotes](https://election.buddyvotes.io/)** (2026 to now): online elections for schools and organisations.
 
 ## Skills
 
