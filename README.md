@@ -58,13 +58,13 @@ Software engineer in Accra, Ghana. I design and build web, mobile and desktop pr
   <tr>
     <td width="50%" valign="top">
       <a href="https://bernardyamoah.com/projects"><img src="previews/quiet-notes-bridge.jpg" alt="Quiet Notes Bridge" width="100%"></a>
-      <br><b><a href="https://bernardyamoah.com/projects">Quiet Notes Bridge</a></b>
-      <br>Gets my Apple Notes onto my Windows PC, pictures and PDFs included. I can add text from my Android phone too. Made for myself.
+      <br><b><a href="https://bernardyamoah.com/projects">Quiet Notes Bridge</a></b> · <a href="https://github.com/bernardyamoah/quiet-notes-bridge">source</a>
+      <br>Gets my Apple Notes onto my Windows PC, pictures and PDFs included. I can add text from my Android phone too. The notes part is open source (beta).
     </td>
     <td width="50%" valign="top">
       <a href="https://bernardyamoah.com/projects"><img src="previews/desk-sync.jpg" alt="Desk sync" width="100%"></a>
       <br><b><a href="https://bernardyamoah.com/projects">Desk sync</a></b>
-      <br>The Android app behind my portfolio: it sends my steps, city, photos and last song to the site. Kotlin, with a Cloudflare Worker. Also made for myself.
+      <br>The Android app behind my portfolio: it sends my steps, city, photos and last song to the site. Kotlin, with a Cloudflare Worker. Made for myself.
     </td>
   </tr>
 </table>
