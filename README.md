@@ -55,6 +55,18 @@ Software engineer in Accra, Ghana. I design and build web, mobile and desktop pr
       <br>A shortcut that saves what was just said in a podcast to my notes, with a link back to that second. Swift, transcribed on the Mac. Also made for myself.
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://bernardyamoah.com/projects"><img src="previews/quiet-notes-bridge.jpg" alt="Quiet Notes Bridge" width="100%"></a>
+      <br><b><a href="https://bernardyamoah.com/projects">Quiet Notes Bridge</a></b>
+      <br>Copies notes from Apple Notes, and text shared from my phone, into the Quiet notes app. A Python background job on my Mac. Made for myself.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://bernardyamoah.com/projects"><img src="previews/desk-sync.jpg" alt="Desk sync" width="100%"></a>
+      <br><b><a href="https://bernardyamoah.com/projects">Desk sync</a></b>
+      <br>The Android app behind my portfolio: it sends my steps, city, photos and last song to the site. Kotlin, with a Cloudflare Worker. Also made for myself.
+    </td>
+  </tr>
 </table>
 
 More on [my projects page](https://bernardyamoah.com/projects). The designs I build with are in [bernard-ui](https://github.com/bernardyamoah/bernard-ui), a skill for Claude Code and Codex.
