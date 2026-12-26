@@ -59,7 +59,7 @@ Software engineer in Accra, Ghana. I design and build web, mobile and desktop pr
     <td width="50%" valign="top">
       <a href="https://bernardyamoah.com/projects"><img src="previews/quiet-notes-bridge.jpg" alt="Quiet Notes Bridge" width="100%"></a>
       <br><b><a href="https://bernardyamoah.com/projects">Quiet Notes Bridge</a></b>
-      <br>Copies notes from Apple Notes, and text shared from my phone, into the Quiet notes app. A Python background job on my Mac. Made for myself.
+      <br>Gets my Apple Notes onto my Windows PC, pictures and PDFs included. I can add text from my Android phone too. Made for myself.
     </td>
     <td width="50%" valign="top">
       <a href="https://bernardyamoah.com/projects"><img src="previews/desk-sync.jpg" alt="Desk sync" width="100%"></a>
